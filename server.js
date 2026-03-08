@@ -1,0 +1,2 @@
+const http=require('http');const fs=require('fs');const path=require('path');
+http.createServer((req,res)=>{const f=req.url==='/'?'index.html':req.url.slice(1);const p=path.join(__dirname,f);fs.readFile(p,(e,d)=>{if(e){res.writeHead(404);return res.end('Not found')}res.writeHead(200,{'Content-Type':f.endsWith('.html')?'text/html':'text/plain'});res.end(d);});}).listen(3000,()=>console.log('EscalationSim on 3000'));
