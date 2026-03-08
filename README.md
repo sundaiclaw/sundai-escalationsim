@@ -21,4 +21,4 @@ EscalationSim simulates how an agent workflow can drift from safe to unsafe acro
 2. Open `http://localhost:3000`
 
 Build on Sundai Club on March 8, 2026  
-Sundai Project: TO_BE_FILLED
+Sundai Project: https://www.sundai.club/projects/5489d278-8e66-4775-a984-ae584f80070c
